@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "861721586211",
+    "project_id": "dressmaker-37f68",
+    "storage_bucket": "dressmaker-37f68.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:861721586211:android:c395299172cd4cb9e5df96",
+        "android_client_info": {
+          "package_name": "com.example.dressmaker"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBI7pzvO3lr5JaH6KyCU7mxj62ohX8YnmY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:861721586211:android:37724231f2391c71e5df96",
+        "android_client_info": {
+          "package_name": "com.example.dressmaker_track"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBI7pzvO3lr5JaH6KyCU7mxj62ohX8YnmY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
